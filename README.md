@@ -1,16 +1,33 @@
-# fashion_dashboard
+# Fashion Dashboard (Flutter)
 
-A new Flutter project.
+This project is a Flutter implementation of the dashboard UI provided in the assessment.
+The goal was to recreate the design using clean Flutter widgets and a simple, organized structure.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+* Custom progress ring with multi-color segments
+* Period selector (Week / Month / Year)
+* Tokens summary card
+* Insightful tips section
+* Achievements horizontal list
+* Invite friends banner
+* Bottom navigation bar
 
-A few resources to get you started if this is your first Flutter project:
+## Tech
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Flutter • Dart
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Structure
+
+The dashboard is organized using small widget functions to keep the code clean and readable.
+
+## Run the Project
+
+Clone the repo and run:
+
+flutter pub get
+flutter run
+
+## Author
+MD Saif 
+Flutter Developer
